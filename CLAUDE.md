@@ -38,3 +38,7 @@ npm run web        # expo start --web
 ## Spelling and grammar
 
 `copycheck` (`~/SideWork/copycheck`) checks user-facing text with cspell and a local LanguageTool server. The local pre-commit hook runs `copycheck --staged --warn`, so it only warns; it lives in `.git/hooks`, not the repo, so a fresh clone needs `copycheck hook`. Run `copycheck` before committing copy changes and fix real mistakes. Proper nouns and project words go in `cspell.json`.
+
+## Pull requests
+
+- No pull requests. I'm the only programmer here, so never open, offer or suggest a PR. When work is ready, commit it, and push when I say.
