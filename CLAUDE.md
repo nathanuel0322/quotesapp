@@ -41,4 +41,4 @@ npm run web        # expo start --web
 
 ## Pull requests
 
-- No pull requests. I'm the only programmer here, so never open, offer or suggest a PR. When work is ready, commit it, and push when I say.
+- No pull requests: I'm the only programmer here. When work is done, commit and push it without asking.
